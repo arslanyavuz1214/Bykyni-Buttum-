@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<title>bykyni-Buttum-Führerschein</title>
+<meta name="description" content="Ein Generator für einen Unterwasser-Führerschein im Stil von bykyni Buttum. Man gestaltet einen eigenen Meeresbewohner mit Farbe, Augen, Mund und Accessoire, trägt Name, Geburtstag, Wohnort und Fahrzeug ein und sieht live die Führerscheinkarte.">
+<meta property="og:title" content="bykyni-Buttum-Führerschein">
+<meta property="og:description" content="Ein Generator für einen Unterwasser-Führerschein im Stil von bykyni Buttum. Man gestaltet einen eigenen Meeresbewohner mit Farbe, Augen, Mund und Accessoire, trägt Name, Geburtstag, Wohnort und Fahrzeug ein und sieht live die Führerscheinkarte.">
+<meta name="claude:search" content="Ein Generator für einen Unterwasser-Führerschein im Stil von bykyni Buttum. Man gestaltet einen eigenen Meeresbewohner mit Farbe, Augen, Mund und Accessoire, trägt Name, Geburtstag, Wohnort und Fahrzeug ein und sieht live die Führerscheinkarte.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231f9fd0'/%3E%3Crect x='12' y='28' width='76' height='46' rx='8' fill='%23ffd23f' stroke='%234a2a00' stroke-width='4'/%3E%3Ccircle cx='36' cy='51' r='13' fill='%23ff7aa8' stroke='%233a2a10' stroke-width='3'/%3E%3Crect x='56' y='38' width='24' height='5' rx='2' fill='%234a2a00'/%3E%3Crect x='56' y='50' width='24' height='5' rx='2' fill='%234a2a00'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<meta name="apple-mobile-web-app-title" content="Führerschein">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#dff6ff;--fg:#0b3a53;--card:#fff;--line:#9ad4ea;--acc:#ff8a3d}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#06222f;--fg:#e6f6ff;--card:#0d3447;--line:#1d5e7a}}
+:root[data-theme="dark"]{--bg:#06222f;--fg:#e6f6ff;--card:#0d3447;--line:#1d5e7a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;padding:14px}
+h1{font-size:1.4rem;margin:4px 0 12px;text-align:center}
+.wrap{max-width:560px;margin:auto}
+.lic{background:linear-gradient(135deg,#ffe27a,#ffb347);color:#4a2a00;border-radius:16px;border:3px solid #4a2a00;padding:12px;box-shadow:0 6px 0 rgba(0,0,0,.25)}
+.lic h2{margin:0;font-size:.95rem;letter-spacing:.06em;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.row{display:flex;gap:10px;margin-top:8px}
+.pic{width:120px;height:140px;background:#8fe0f5;border:2px solid #4a2a00;border-radius:10px;overflow:hidden;flex:none}
+.pic svg{width:100%;height:100%;display:block}
+.dat{font-size:.78rem;line-height:1.35;min-width:0}
+.dat b{display:block;font-size:.62rem;opacity:.7;text-transform:uppercase;margin-top:3px}
+.dat span{font-size:.9rem;font-weight:700;word-break:break-word}
+.foot{display:flex;justify-content:space-between;font-size:.7rem;margin-top:8px;font-family:monospace}
+.panel{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:12px;margin-top:14px}
+.panel h3{margin:0 0 8px;font-size:1rem}
+label{display:block;font-size:.8rem;margin:8px 0 3px;font-weight:600}
+input,select{display:block;width:100%;max-width:100%;min-width:0;height:44px;min-height:44px;margin:0;padding:8px 10px;line-height:24px;border-radius:8px;border:2px solid var(--line);background:var(--bg);color:var(--fg);font-size:1rem;font-family:inherit;-webkit-appearance:none;appearance:none}
+input[type="date"]{text-align:left}
+input[type="date"]::-webkit-date-and-time-value{text-align:left;min-height:1.2em}
+select{padding-right:32px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%235a9bb5' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 10px center}
+.opts{display:flex;flex-wrap:wrap;gap:6px}
+.opts button{padding:8px 11px;border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--fg);font-size:.85rem;cursor:pointer}
+.opts button.on{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:700}
+.sw{width:34px;height:34px;border-radius:50%;padding:0!important}
+.sw.on{outline:3px solid var(--fg)}
+.big{width:100%;margin-top:14px;padding:14px;border:0;border-radius:12px;background:var(--acc);color:#fff;font-size:1.1rem;font-weight:800;cursor:pointer}
+.stamp{display:none;text-align:center;margin-top:10px;font-weight:800;color:#1a9d4a}
+.stamp.show{display:block}
+.note{font-size:.75rem;text-align:center;opacity:.75;margin-top:10px}
+body.only .panel,body.only h1,body.only .big,body.only .note,body.only .stamp{display:none}
+body.only{min-height:100vh;display:flex;align-items:center}
+body.only .wrap{width:100%}
+</style></head><body><div class="wrap">
+<h1>🫧 bykyni-Buttum-Führerschein</h1>
+<div class="lic" id="lic">
+<h2><span>UNTERWASSER-FÜHRERSCHEIN</span><span>🌊 bykyni Buttum</span></h2>
+<div class="row"><div class="pic" id="pic"></div>
+<div class="dat">
+<b>Name</b><span id="oName">—</span>
+<b>Geboren</b><span id="oBirth">—</span>
+<b>Wohnort</b><span id="oHome">—</span>
+<b>Fahrzeug · Klasse</b><span id="oCar">—</span>
+</div></div>
+<div class="foot"><span id="oNr">Nr. ---</span><span id="oExp">gültig bis —</span></div>
+</div>
+<div class="stamp" id="stamp">✅ BESTANDEN! Gute Fahrt unter Wasser!</div>
+
+<div class="panel"><h3>1 · Deine Daten</h3>
+<label>Name</label><input id="name" value="" placeholder="z. B. Blubb McWelle" maxlength="24">
+<label>Geburtstag</label><input id="birth" type="date">
+<label>Wohnort in bykyni Buttum</label><input id="home" placeholder="z. B. Ananas-Allee 7" maxlength="30">
+<label>Fahrzeug</label>
+<select id="car"><option>Bootsmobil</option><option>Seifenblasen-Flitzer</option><option>Muschel-Cabrio</option><option>Quallen-Roller</option><option>Seetang-Bus</option><option>Anker-Kart</option></select>
+<label>Klasse</label>
+<select id="cls"><option value="A">A · Anfänger-Blubber</option><option value="B">B · Seegras-Cruiser</option><option value="C">C · Tiefsee-Profi</option></select>
+</div>
+
+<div class="panel"><h3>2 · Dein Charakter</h3>
+<label>Körper</label><div class="opts" id="gBody"></div>
+<label>Farbe</label><div class="opts" id="gCol"></div>
+<label>Augen</label><div class="opts" id="gEye"></div>
+<label>Mund</label><div class="opts" id="gMouth"></div>
+<label>Accessoire</label><div class="opts" id="gAcc"></div>
+</div>
+<button class="big" id="go">🚗 Prüfung ablegen!</button>
+<div class="note">Tipp: Mach einen Screenshot von deinem Führerschein, um ihn zu behalten.</div>
+</div>
+<script>
+var S={body:0,col:'#ffd23f',eye:0,mouth:0,acc:0};
+var BODY=['Blob','Fisch','Qualle','Eckig'],EYE=['Groß','Müde','Funkel'],MOUTH=['Lächeln','Offen','Zunge'],ACC=['Keins','Hut','Brille','Schleife'];
+var COLS=['#ffd23f','#ff7aa8','#6fe08b','#a98bff','#ff9a4a','#5fc8ff'];
+function $(i){return document.getElementById(i)}
+function build(id,arr,key){var h=$(id);h.innerHTML='';arr.forEach(function(t,i){var b=document.createElement('button');b.textContent=t;b.className=S[key]===i?'on':'';b.onclick=function(){S[key]=i;ui()};h.appendChild(b)})}
+function ui(){
+build('gBody',BODY,'body');build('gEye',EYE,'eye');build('gMouth',MOUTH,'mouth');build('gAcc',ACC,'acc');
+var c=$('gCol');c.innerHTML='';COLS.forEach(function(k){var b=document.createElement('button');b.className='sw'+(S.col===k?' on':'');b.style.background=k;b.setAttribute('aria-label','Farbe');b.onclick=function(){S.col=k;ui()};c.appendChild(b)});
+draw();
+}
+function draw(){
+var k=S.col,s='<svg viewBox="0 0 120 140" xmlns="http://www.w3.org/2000/svg"><circle cx="20" cy="25" r="5" fill="#fff" opacity=".5"/><circle cx="100" cy="40" r="7" fill="#fff" opacity=".4"/><circle cx="88" cy="15" r="3" fill="#fff" opacity=".5"/>';
+var st='stroke="#3a2a10" stroke-width="3"';
+if(S.body==0)s+='<ellipse cx="60" cy="78" rx="42" ry="46" fill="'+k+'" '+st+'/>';
+if(S.body==1)s+='<path d="M96 78 L118 58 L118 98 Z" fill="'+k+'" '+st+'/><ellipse cx="58" cy="78" rx="42" ry="38" fill="'+k+'" '+st+'/>';
+if(S.body==2){s+='<path d="M24 82 Q24 28 60 28 Q96 28 96 82 Z" fill="'+k+'" '+st+'/>';for(var i=0;i<4;i++)s+='<path d="M'+(32+i*18)+' 82 q-6 14 0 22 q6 8 0 20" fill="none" stroke="'+k+'" stroke-width="7" stroke-linecap="round"/>'}
+if(S.body==3)s+='<rect x="20" y="36" width="80" height="86" rx="12" fill="'+k+'" '+st+'/>';
+var ey=S.body==2?62:68,ex=S.body==1?46:60;
+function eye(x){
+if(S.eye==0)return '<circle cx="'+x+'" cy="'+ey+'" r="11" fill="#fff" '+st+'/><circle cx="'+x+'" cy="'+ey+'" r="4.5" fill="#2a6fd6"/><circle cx="'+x+'" cy="'+ey+'" r="2" fill="#000"/>';
+if(S.eye==1)return '<path d="M'+(x-10)+' '+ey+' Q'+x+' '+(ey+9)+' '+(x+10)+' '+ey+'" fill="none" '+st+' stroke-linecap="round"/>';
+return '<circle cx="'+x+'" cy="'+ey+'" r="11" fill="#fff" '+st+'/><circle cx="'+x+'" cy="'+ey+'" r="6" fill="#222"/><circle cx="'+(x-2)+'" cy="'+(ey-2)+'" r="2.2" fill="#fff"/>'}
+s+=eye(ex-15)+eye(ex+15);
+var my=ey+24;
+if(S.mouth==0)s+='<path d="M'+(ex-16)+' '+my+' Q'+ex+' '+(my+14)+' '+(ex+16)+' '+my+'" fill="none" '+st+' stroke-linecap="round"/>';
+if(S.mouth==1)s+='<path d="M'+(ex-14)+' '+my+' Q'+ex+' '+(my+22)+' '+(ex+14)+' '+my+' Z" fill="#7a1f2b" '+st+'/>';
+if(S.mouth==2)s+='<path d="M'+(ex-14)+' '+my+' Q'+ex+' '+(my+12)+' '+(ex+14)+' '+my+'" fill="none" '+st+' stroke-linecap="round"/><path d="M'+(ex-4)+' '+(my+6)+' q4 14 9 0 Z" fill="#ff6b8a" stroke="#3a2a10" stroke-width="2"/>';
+if(S.acc==1){var ty=S.body==2?30:S.body==3?36:34;s+='<rect x="'+(ex-26)+'" y="'+(ty-18)+'" width="52" height="20" rx="4" fill="#d33" '+st+'/><rect x="'+(ex-36)+'" y="'+(ty+1)+'" width="72" height="8" rx="4" fill="#d33" '+st+'/>'}
+if(S.acc==2)s+='<circle cx="'+(ex-15)+'" cy="'+ey+'" r="14" fill="#9ee8ff" fill-opacity=".35" '+st+'/><circle cx="'+(ex+15)+'" cy="'+ey+'" r="14" fill="#9ee8ff" fill-opacity=".35" '+st+'/><path d="M'+(ex-1)+' '+ey+' h2" '+st+'/>';
+if(S.acc==3)s+='<path d="M'+ex+' '+(my+22)+' l-16 -9 v18 Z M'+ex+' '+(my+22)+' l16 -9 v18 Z" fill="#e0338a" '+st+'/><circle cx="'+ex+'" cy="'+(my+22)+'" r="4" fill="#e0338a" '+st+'/>';
+$('pic').innerHTML=s+'</svg>'}
+function fmt(d){if(!d)return '—';var p=d.split('-');return p[2]+'.'+p[1]+'.'+p[0]}
+function info(){
+$('oName').textContent=$('name').value||'Namenlos';
+$('oBirth').textContent=fmt($('birth').value);
+$('oHome').textContent=$('home').value||'Irgendwo im Meer';
+$('oCar').textContent=$('car').value+' · '+$('cls').value;
+}
+var nr='';function mkNr(){nr='BB-'+Math.floor(1000+Math.random()*9000)+'-'+'ABCDEFGHJKLMNPQRSTUVWXYZ'.charAt(Math.floor(Math.random()*24))+Math.floor(10+Math.random()*90);}
+['name','birth','home','car','cls'].forEach(function(i){$(i).addEventListener('input',info);$(i).addEventListener('change',info)});
+$('go').onclick=function(){mkNr();var ex='gültig bis 12/'+(new Date().getFullYear()+10);$('oNr').textContent='Nr. '+nr;$('oExp').textContent=ex;info();try{localStorage.setItem('bbLicense',JSON.stringify({n:$('name').value,b:$('birth').value,h:$('home').value,c:$('car').value,k:$('cls').value,S:S,nr:nr,ex:ex}))}catch(e){}document.body.classList.add('only');window.scrollTo(0,0);$('lic').animate([{transform:'rotate(-3deg) scale(1.04)'},{transform:'none'}],{duration:400})};
+mkNr();$('oNr').textContent='Nr. '+nr;$('oExp').textContent='gültig bis 12/'+(new Date().getFullYear()+10);
+(function(){var d=null;try{d=JSON.parse(localStorage.getItem('bbLicense')||'null')}catch(e){}
+if(d){$('name').value=d.n;$('birth').value=d.b;$('home').value=d.h;$('car').value=d.c;$('cls').value=d.k;S=d.S;nr=d.nr;ui();info();$('oNr').textContent='Nr. '+d.nr;$('oExp').textContent=d.ex;document.body.classList.add('only')}else{info();ui()}
+var t;$('lic').addEventListener('pointerdown',function(){t=setTimeout(function(){document.body.classList.remove('only')},900)});['pointerup','pointerleave','pointercancel'].forEach(function(e){$('lic').addEventListener(e,function(){clearTimeout(t)})});})();
+</script></body></html>
